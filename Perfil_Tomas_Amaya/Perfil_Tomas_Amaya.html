@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Perfil - Tomás Amaya</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#eaf6fb;
+      --card:#ffffff;
+      --accent:#0b79c1;
+      --accent-2:#1e90d3;
+      --muted:#7d8b93;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: 'Poppins', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:linear-gradient(180deg,var(--bg),#f7fbfd);
+      color:#1f2933;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:40px 16px;
+    }
+
+    .profile-card{
+      max-width:1100px;
+      margin:0 auto;
+      background:transparent;
+      border-radius:18px;
+      padding:38px;
+      display:grid;
+      grid-template-columns:1fr 360px;
+      gap:28px;
+      align-items:center;
+    }
+
+    .intro{
+      background:rgba(255,255,255,0.6);
+      padding:28px;
+      border-radius:14px;
+    }
+    .small-hello{
+      color:var(--accent-2);
+      font-weight:600;
+      margin:0 0 6px 0;
+      font-size:16px;
+    }
+    h1{
+      margin:0 0 6px 0;
+      font-size:48px;
+      line-height:1;
+      letter-spacing:-0.5px;
+    }
+    .subtitle{
+      color:var(--accent-2);
+      margin:0 0 18px 0;
+      font-weight:600;
+      font-size:18px;
+    }
+    p.description{
+      color:#6b7280;
+      margin:0;
+      font-size:16px;
+      line-height:1.7;
+    }
+
+    .avatar-wrap{
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      min-height:320px;
+      position:relative;
+    }
+    .avatar-bg{
+      position:absolute;
+      right:40px;
+      width:280px;
+      height:280px;
+      border-radius:50%;
+      background:radial-gradient(circle at 25% 25%, #d7f0fb 0%, var(--accent) 45%);
+      box-shadow:0 12px 30px rgba(11,121,193,0.12);
+      z-index:1;
+    }
+    .avatar{
+      position:relative;
+      z-index:2;
+      width:220px;
+      height:220px;
+      border-radius:50%;
+      overflow:hidden;
+      display:block;
+      box-shadow:0 14px 30px rgba(16,24,40,0.12);
+      border:8px solid rgba(255,255,255,0.6);
+      background:#f3f7fb;
+      object-fit:cover;
+    }
+
+    @media (max-width:900px){
+      .profile-card{grid-template-columns:1fr; gap:18px}
+      .avatar-bg{right:50%; transform:translateX(50%);}
+      .avatar-wrap{min-height:220px}
+      h1{font-size:36px}
+    }
+  </style>
+</head>
+<body>
+  <main class="profile-card">
+    <section class="intro">
+      <div class="small-hello">Hola, soy</div>
+      <h1>Tomás Amaya</h1>
+      <div class="subtitle">Estudiante de Ingeniería en Tecnología</div>
+      <p class="description">Me considero una persona creativa, apasionada, proactiva, visionaria, adaptable al cambio, con facilidad de aprender cosas nuevas, liderar y trabajar en equipo. Disfruto creando soluciones mediadas por tecnología que causen impacto en las personas.</p>
+    </section>
+
+    <aside class="avatar-wrap" aria-hidden="true">
+      <div class="avatar-bg" ></div>
+      <img class="avatar" src="1762649319823.jpg" alt="Avatar - Tomás Amaya" />
+    </aside>
+  </main>
+</body>
+</html>
